@@ -13,7 +13,7 @@ import { AppService } from './app.service';
       port: 3306,
       username: 'root',
       password: 'admin',
-      database: 'notebooks',
+    database: 'jestolava_db',
       entities: [__dirname + '/**/*.entity{.ts,.js}'],
       synchronize: true, 
     }),
